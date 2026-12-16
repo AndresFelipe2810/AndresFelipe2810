@@ -15,7 +15,7 @@ Aprendo haciendo cosas que se puedan usar: juegos, sitios web, herramientas.<br>
 <tr>
 <td width="50%" valign="top">
 <a href="https://andresfelipe2810.github.io/proyecto_javascript/"><img src="assets/pokemon.svg" alt="Pokémon Card Battle Arena" /></a>
-<p>Batallas de cartas por turnos, contra la máquina o contra otro jugador en línea. Hecho en equipo con <a href="https://github.com/Nicolas121705">Nicolas Archila</a>.</p>
+<p>Batallas de cartas por turnos, contra la máquina o contra otro jugador en línea.</p>
 <a href="https://andresfelipe2810.github.io/proyecto_javascript/"><img src="https://img.shields.io/badge/▶_Jugar-f59e0b?style=for-the-badge" alt="Jugar" /></a>
 <a href="https://github.com/AndresFelipe2810/proyecto_javascript"><img src="https://img.shields.io/badge/Código-0d1117?style=for-the-badge&logo=github" alt="Código" /></a>
 </td>
