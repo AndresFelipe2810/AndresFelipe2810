@@ -1,8 +1,4 @@
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=230&section=header&text=Andr%C3%A9s%20Felipe%20Pinz%C3%B3n&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=%3C%2F%3E%20Desarrollador%20en%20formaci%C3%B3n&descSize=19&descAlignY=58" alt="Andrés Felipe Pinzón - Desarrollador en formación" />
-
-</div>
+<img width="100%" src="banner.svg" alt="Andrés Felipe Pinzón - Desarrollador en formación" />
 
 ### Hola, soy Andrés 👋
 
@@ -12,16 +8,16 @@ Estudiante de desarrollo de software en San Gil, Colombia. Aprendo construyendo:
 
 ### 🚀 Proyectos destacados
 
-**🃏 [Pokémon Card Battle Arena](https://github.com/AndresFelipe2810/proyecto_javascript)**
+**🃏 [Pokémon Card Battle Arena](https://github.com/AndresFelipe2810/proyecto_javascript)**<br>
 Juego web de batallas de cartas por turnos, contra la máquina o en línea. En equipo con [Nicolas Archila](https://github.com/Nicolas121705).
 
-**🐾 [Fundación Patitas Felices](https://github.com/AndresFelipe2810/Proyecto-html-css-oct)**
+**🐾 [Fundación Patitas Felices](https://github.com/AndresFelipe2810/Proyecto-html-css-oct)**<br>
 Sitio responsive de adopción de mascotas, hecho solo con HTML y CSS, sin JavaScript.
 
-**⚙️ [Sistema de Gestión Software FJ](https://github.com/AndresFelipe2810/Sistema-Gestion-SoftwareFJ-Fase4)**
+**⚙️ [Sistema de Gestión Software FJ](https://github.com/AndresFelipe2810/Sistema-Gestion-SoftwareFJ-Fase4)**<br>
 Gestión de clientes, servicios y reservas en Python con POO. En equipo: hice el módulo de clientes, el manejo de excepciones, el logging y sus pruebas.
 
-**🎡 [Ruleta de participación](https://github.com/AndresFelipe2810/ruleta-participacion)**
+**🎡 [Ruleta de participación](https://github.com/AndresFelipe2810/ruleta-participacion)**<br>
 Ruleta para elegir opciones al azar, organizadas por grupos.
 
 ---
