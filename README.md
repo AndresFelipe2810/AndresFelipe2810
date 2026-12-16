@@ -1,38 +1,43 @@
-# Hi there, I'm Andrés Felipe 👋
+<div align="center">
 
-🚀 **Full Stack & Mobile Developer** building modern web applications, mobile apps, and automated workflows.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=230&section=header&text=Andr%C3%A9s%20Felipe%20Pinz%C3%B3n&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=%3C%2F%3E%20Desarrollador%20en%20formaci%C3%B3n&descSize=19&descAlignY=58" alt="Andrés Felipe Pinzón - Desarrollador en formación" />
 
----
+</div>
 
-### 💻 Tech Stack & Tools
+### Hola, soy Andrés 👋
 
-#### **Frontend & Mobile**
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt.js-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-#### **Backend, Cloud & Databases**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+Estudiante de desarrollo de software en San Gil, Colombia. Aprendo construyendo: desde juegos web hasta sistemas en Python, y ahora estoy explorando en qué área quiero especializarme.
 
 ---
 
-### 📈 GitHub Stats
+### 🚀 Proyectos destacados
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=AndresFelipe2810&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AndresFelipe2810&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+**🃏 [Pokémon Card Battle Arena](https://github.com/AndresFelipe2810/proyecto_javascript)**
+Juego web de batallas de cartas por turnos, contra la máquina o en línea. En equipo con [Nicolas Archila](https://github.com/Nicolas121705).
+
+**🐾 [Fundación Patitas Felices](https://github.com/AndresFelipe2810/Proyecto-html-css-oct)**
+Sitio responsive de adopción de mascotas, hecho solo con HTML y CSS, sin JavaScript.
+
+**⚙️ [Sistema de Gestión Software FJ](https://github.com/AndresFelipe2810/Sistema-Gestion-SoftwareFJ-Fase4)**
+Gestión de clientes, servicios y reservas en Python con POO. En equipo: hice el módulo de clientes, el manejo de excepciones, el logging y sus pruebas.
+
+**🎡 [Ruleta de participación](https://github.com/AndresFelipe2810/ruleta-participacion)**
+Ruleta para elegir opciones al azar, organizadas por grupos.
 
 ---
 
-### 📫 Connect with me
+### 🛠️ Con qué trabajo
 
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://linkedin.com/in/) <!-- Agrega tu enlace de LinkedIn si lo tienes -->
+<img src="https://skillicons.dev/icons?i=js,html,css,py,nextjs,git" alt="JavaScript, HTML, CSS, Python, Next.js, Git" />
+
+![SQL](https://img.shields.io/badge/SQL-1f6feb?style=for-the-badge)
+
+### 🔭 He explorado
+
+<img src="https://skillicons.dev/icons?i=flutter,firebase" alt="Flutter, Firebase" />
+
+---
+
+### 📫 Contacto
+
+[![Email](https://img.shields.io/badge/andresfelip410@gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andresfelip410@gmail.com)
