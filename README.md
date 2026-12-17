@@ -1,13 +1,12 @@
 <img width="100%" src="banner.svg" alt="Andrés Felipe Pinzón - Desarrollador en formación" />
 
-<div align="center">
+## 👋 Hola, soy Andrés
 
-### Hola, soy Andrés 👋
+Soy desarrollador de software de San Gil, Santander. Me gusta llevar una idea hasta el punto en que alguien la puede usar de verdad, ya sea una app en la tienda, un negocio vendiendo en línea o un juego que abres en el navegador.
 
-Aprendo haciendo cosas que se puedan usar: juegos, sitios web, herramientas.<br>
-**Tres de mis proyectos están en vivo. Ábrelos y pruébalos.** 👇
+He trabajado en **[Zippy](https://apps.apple.com/co/app/zippy/id6760419402)**, una app de transporte disponible en App Store y Google Play, y en **[Belae Active](https://belaeactive.com/)**, un e-commerce en producción. Combino esa experiencia con mis estudios de Ingeniería de Sistemas y mi formación en Campuslands.
 
-</div>
+Fuera de la sintaxis, lo que más valoro es resolver bien el problema, comunicarme claro y trabajar en equipo.
 
 ## 🚀 Proyectos
 
@@ -41,14 +40,15 @@ Aprendo haciendo cosas que se puedan usar: juegos, sitios web, herramientas.<br>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/transporte.svg" alt="App de Transporte" />
-<p>Primera versión funcional de una app de transporte: registro de pasajeros y conductores, billetera, retos y recompensas. Incluyó la preparación para Play Store y App Store.</p>
-<img src="https://img.shields.io/badge/App_móvil-10b981?style=for-the-badge" alt="App móvil" />
+<a href="https://apps.apple.com/co/app/zippy/id6760419402"><img src="assets/transporte.svg" alt="Zippy" /></a>
+<p>App de transporte con registro para pasajeros y conductores, billetera, retos y recompensas. Disponible en App Store y Google Play.</p>
+<a href="https://apps.apple.com/co/app/zippy/id6760419402"><img src="https://img.shields.io/badge/App_Store-10b981?style=for-the-badge&logo=apple&logoColor=white" alt="App Store" /></a>
+<a href="https://play.google.com/store/apps/details?id=zippyrider.com"><img src="https://img.shields.io/badge/Google_Play-0d1117?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" /></a>
 </td>
 <td width="50%" valign="top">
-<img src="assets/belae.svg" alt="Belae Active" />
+<a href="https://belaeactive.com/"><img src="assets/belae.svg" alt="Belae Active" /></a>
 <p>Diseño, configuración y gestión de una tienda en línea: catálogo de productos, experiencia de usuario y puesta en producción.</p>
-<img src="https://img.shields.io/badge/En_producción-d946ef?style=for-the-badge" alt="En producción" />
+<a href="https://belaeactive.com/"><img src="https://img.shields.io/badge/▶_Ver_tienda-d946ef?style=for-the-badge" alt="Ver tienda" /></a>
 </td>
 </tr>
 </table>
@@ -81,14 +81,14 @@ Aprendo haciendo cosas que se puedan usar: juegos, sitios web, herramientas.<br>
 
 - 🎓 Ingeniería de Sistemas en la UNAD
 - 💻 Técnico en Desarrollo de Software en Campuslands
-- 🔎 Construyendo en web, móvil y backend para descubrir en qué quiero especializarme
-- 🤝 Abierto a proyectos en equipo, prácticas y a aprender de otros devs
+- 🎯 Enfocado en desarrollo full stack, web y móvil
+- 🌎 Español nativo · Inglés A2, avanzando a B1
 
 ---
 
 <div align="center">
 
-**¿Hacemos algo juntos?**
+**Contacto**
 
 <a href="mailto:andresfelip410@gmail.com"><img src="https://img.shields.io/badge/Escríbeme-1f6feb?style=for-the-badge&logo=gmail&logoColor=white" alt="Escríbeme" /></a>
 
