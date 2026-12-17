@@ -39,28 +39,49 @@ Aprendo haciendo cosas que se puedan usar: juegos, sitios web, herramientas.<br>
 <a href="https://github.com/AndresFelipe2810/Sistema-Gestion-SoftwareFJ-Fase4"><img src="https://img.shields.io/badge/Código-0d1117?style=for-the-badge&logo=github" alt="Código" /></a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/transporte.svg" alt="App de Transporte" />
+<p>Primera versión funcional de una app de transporte: registro de pasajeros y conductores, billetera, retos y recompensas. Incluyó la preparación para Play Store y App Store.</p>
+<img src="https://img.shields.io/badge/App_móvil-10b981?style=for-the-badge" alt="App móvil" />
+</td>
+<td width="50%" valign="top">
+<img src="assets/belae.svg" alt="Belae Active" />
+<p>Diseño, configuración y gestión de una tienda en línea: catálogo de productos, experiencia de usuario y puesta en producción.</p>
+<img src="https://img.shields.io/badge/En_producción-d946ef?style=for-the-badge" alt="En producción" />
+</td>
+</tr>
 </table>
 
 ## 🛠️ Stack
 
 <div align="center">
 
-**Con lo que construyo**
+**Frontend**
 
-<img src="https://skillicons.dev/icons?i=js,html,css,python,nextjs,react,tailwind,vite,git,github" alt="JavaScript, HTML, CSS, Python, Next.js, React, Tailwind, Vite, Git, GitHub" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,vite" alt="HTML, CSS, JavaScript, React, Next.js, Tailwind, Vite" />
+
+**Backend y datos**
+
+<img src="https://skillicons.dev/icons?i=python,supabase,firebase" alt="Python, Supabase, Firebase" />
 
 <img src="https://img.shields.io/badge/SQL-1f6feb?style=for-the-badge" alt="SQL" />
 
-**Lo que he explorado**
+**Móvil**
 
-<img src="https://skillicons.dev/icons?i=flutter,firebase" alt="Flutter, Firebase" />
+<img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" />
+
+**Herramientas y deploy**
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,vercel,wordpress" alt="Git, GitHub, Linux, Vercel, WordPress" />
 
 </div>
 
 ## 🧭 Ahora mismo
 
-- 📍 Estudiando desarrollo de software desde San Gil, Colombia
-- 🔎 Probando de todo para descubrir en qué quiero especializarme
+- 🎓 Ingeniería de Sistemas en la UNAD
+- 💻 Técnico en Desarrollo de Software en Campuslands
+- 🔎 Construyendo en web, móvil y backend para descubrir en qué quiero especializarme
 - 🤝 Abierto a proyectos en equipo, prácticas y a aprender de otros devs
 
 ---
